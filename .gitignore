@@ -1,0 +1,5 @@
+lib/mysql-connector-j-26.10.0/*
+!lib/mysql-connector-j-26.10.0/*.jar
+bin/
+db.properties
+*.class
